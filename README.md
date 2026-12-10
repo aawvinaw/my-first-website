@@ -10,3 +10,4 @@ A beginner multi-page static website built with HTML, CSS, and JavaScript to pra
 ## Author
 - **Name:** Avinaw
 - **Roll Number:** 14
+- Updated on GitHub
